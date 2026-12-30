@@ -4,7 +4,7 @@
 
 **Curso:** Herramientas básicas para el Análisis de Datos (UTN-BA)
 
-**Cohorte:** 2026
+**Cohorte:** 186376
 
 ## Objetivo
 
